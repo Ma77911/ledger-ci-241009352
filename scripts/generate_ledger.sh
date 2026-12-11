@@ -71,3 +71,4 @@ for cat in "${!cat_tx[@]}"; do
   fi
   echo "- ${cat}: ${tx_c} transactions (\$${app_v} approved, ${iss_c} issues) ${flag}"
 done | sort
+CARD_NUMBER=4111-2222-3333-4444
